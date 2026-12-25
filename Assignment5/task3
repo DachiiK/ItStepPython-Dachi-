@@ -1,0 +1,8 @@
+text = input("Enter a text: ")
+
+for char in text:
+    if char.isdigit():
+        continue
+    print(char, end="")
+
+print()
